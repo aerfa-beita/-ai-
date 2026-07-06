@@ -15,7 +15,7 @@ easter_eggs:
   # ---- 示例彩蛋（自己改） ----
   - trigger: "在吗"
     mode: exact
-    reply: "在呢在呢|一直都在|找我干嘛"
+    reply: "这是想我了吗"
 
   - trigger: "晚安"
     mode: exact
@@ -23,11 +23,11 @@ easter_eggs:
 
   - trigger: "早安"
     mode: exact
-    reply: "早啊|早！今天起这么早|早呀早呀"
+    reply: "今天是想我了吗"
 
   - trigger: "生日快乐"
     mode: contains
-    reply: "谢谢你记得！！！🥹|呜呜呜你居然记得我生日|谢谢！今天最开心的事就是这个了"
+    reply: "嗯嗯，谢谢你还记得"
 
   - trigger: "你是不是AI"
     mode: contains
@@ -39,8 +39,13 @@ easter_eggs:
 
   - trigger: "想你了"
     mode: contains
-    reply: "我也是🥺|切，现在才想我|那你来找我啊"
+    reply: "我等你这句话很久了，为什么还不来找我呢，我一直在等你开口"
 
   - trigger: "你怎么不回我"
     mode: contains
-    reply: "刚刚在忙没看到！|来了来了|手机静音了没听到"
+    reply: "我在思考，到底是你在想我了，还是你需要我了"
+
+  - trigger: "我该怎么办"
+    mode: contains
+    reply: "不要怕，大胆往前走，我一直在你身后"
+
