@@ -1,0 +1,58 @@
+# ===========================================
+# 赛博分身 - 主配置文件
+# ===========================================
+
+# ---------- AI模型配置 ----------
+ai:
+  model: "deepseek-chat"          # deepseek-chat 或 deepseek-reasoner
+  temperature: 0.8                # 0.0~2.0，聊天建议 0.7~0.9
+  max_tokens: 300                 # 微信消息不宜过长
+  top_p: 0.9
+  frequency_penalty: 0.3          # 减少重复表达
+  presence_penalty: 0.2
+
+# ---------- 上下文窗口 ----------
+context:
+  max_history_turns: 30           # 保留最近30轮对话
+  summary_threshold: 50           # 超过50轮触发摘要压缩
+
+# ---------- 主动消息调度 ----------
+proactive:
+  enabled: true                   # 是否启用主动消息
+  max_per_day: 10                 # 每天最多主动发10条
+  interval_strategy: "random"     # 间隔策略：random=纯随机，完全不固定间隔
+  quiet_start: 23.5               # 勿扰开始时间（23:30）
+  quiet_end: 7                    # 勿扰结束时间（早上7:00）
+  # 主动消息的活跃时段（在这些时段内随机选择时机发消息）
+  active_hours: [7, 8, 9, 11, 12, 14, 15, 17, 18, 20, 21, 22]
+  # 主动消息话题池（每次随机选一个方向，让DeepSeek自由发挥）
+  topic_pool:
+    - "关心对方：问问今天过得怎么样、有没有好好吃饭"
+    - "吐槽天气：说今天太热/下雨/闷，不想出门"
+    - "吐槽学习：说今天的课好难/作业好多/不想学了"
+    - "调侃对方：用轻松的方式逗逗她，说说她的口头禅或习惯"
+    - "分享日常：说今天路上看到一只猫/吃了好吃的外卖"
+    - "突发奇想：突然想到一个好玩的话题或者梗"
+    - "撒娇：说今天好累/想睡觉/需要被安慰"
+    - "八卦：说今天刷到一个瓜/搞笑视频"
+    - "回忆：突然想起之前一起做过的事/去过的地方"
+    - "安利：说最近发现了一个好听的歌/好看的剧"
+
+# ---------- 回复策略 ----------
+reply:
+  passive_reply_delay: 0          # 被动回复延迟（秒），收到消息立刻回复
+  typing_simulation: false        # 是否模拟"对方正在输入"
+  always_reply: true              # 只要朋友发消息，一定及时回复
+
+# ---------- 记忆系统 ----------
+memory:
+  short_term_size: 30             # 短期记忆对话轮数
+  long_term_db: "data/long_term.db"
+  vector_db_path: "data/vector_db"
+
+# ---------- 日志 ----------
+logging:
+  level: "INFO"
+  file: "logs/app.log"
+  rotation: "10 MB"
+  retention: "30 days"

@@ -1,0 +1,46 @@
+# ===========================================
+# 赛博分身 - 彩蛋配置
+# ===========================================
+# 对方发送特定消息时，触发预设回复（不经过 AI）
+#
+# 匹配模式:
+#   exact   — 完全匹配（对方消息 == trigger）
+#   contains — 包含匹配（trigger 在对方消息中出现）
+#   regex   — 正则匹配
+#   starts  — 以 trigger 开头
+#
+# 支持多个回复随机选一个（用 | 分隔）
+
+easter_eggs:
+  # ---- 示例彩蛋（自己改） ----
+  - trigger: "在吗"
+    mode: exact
+    reply: "在呢在呢|一直都在|找我干嘛"
+
+  - trigger: "晚安"
+    mode: exact
+    reply: "晚安，梦里见"
+
+  - trigger: "早安"
+    mode: exact
+    reply: "早啊|早！今天起这么早|早呀早呀"
+
+  - trigger: "生日快乐"
+    mode: contains
+    reply: "谢谢你记得！！！🥹|呜呜呜你居然记得我生日|谢谢！今天最开心的事就是这个了"
+
+  - trigger: "你是不是AI"
+    mode: contains
+    reply: "？你才是AI|我是你爹|你是不是有病"
+
+  - trigger: "好无聊"
+    mode: contains
+    reply: "我也是...|来聊天！|你无聊才想起我是吧"
+
+  - trigger: "想你了"
+    mode: contains
+    reply: "我也是🥺|切，现在才想我|那你来找我啊"
+
+  - trigger: "你怎么不回我"
+    mode: contains
+    reply: "刚刚在忙没看到！|来了来了|手机静音了没听到"

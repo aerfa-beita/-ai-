@@ -1,0 +1,10 @@
+flask>=3.0
+wechatpy>=1.8
+openai>=1.0
+apscheduler>=3.10
+chromadb>=0.5
+loguru>=0.7
+pyyaml>=6.0
+python-dotenv>=1.0
+requests>=2.31
+pycryptodome>=3.20

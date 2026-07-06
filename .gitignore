@@ -1,0 +1,39 @@
+# 敏感凭据
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# 日志
+logs/
+
+# 数据（聊天记录是隐私，不上传）
+data/raw/
+data/long_term.db
+data/vector_db/
+
+# 运行时环境
+.conda/
+cyber_me/
+myenv/
+*.egg
+
+# IDE
+.vscode/
+.idea/
+
+# 二进制工具
+tools/cloudflared.exe
+
+# 系统文件
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Claude
+.claude/
